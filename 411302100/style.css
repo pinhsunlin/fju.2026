@@ -1,0 +1,241 @@
+/* 通用風格 */
+body {
+    margin: 0;
+    font-family: "Noto Sans TC", sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+.content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Hero 主標語 */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: url('https://picsum.photos/1200/400?random=1') center/cover no-repeat;
+    color: white;
+}
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+/* 熱門行程推薦 */
+.popular-tours h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* --- 專屬熱門行程卡片 --- */
+.popular-tours .tours-slider {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+
+.popular-tours .tour-card {
+    min-width: 280px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+    padding: 15px;
+    flex-shrink: 0;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.popular-tours .tour-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+.popular-tours .tour-card img {
+    width: 300px;
+    border-radius: 12px;
+    height: auto;
+    object-fit: cover;
+}
+.popular-tours .tour-card h3 {
+    margin: 10px 0 5px;
+    font-size: 1.2rem;
+}
+.popular-tours .tour-card p {
+    margin: 2px 0;
+    font-size: 0.9rem;
+}
+
+/* 為什麼選擇我們 */
+.why-us h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+.why-us ul {
+    list-style: none;
+    padding: 0;
+}
+.why-us li {
+    background: #fff3e0;
+    margin: 8px 0;
+    padding: 12px 15px;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+/* 主題旅遊分類 */
+.tour-categories h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+.category-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.category-card {
+    flex: 1 1 calc(20% - 20px);
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+.category-card:hover {
+    transform: translateY(-5px);
+}
+.category-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+.category-card h3 {
+    padding: 10px 0;
+    font-size: 1.1rem;
+}
+
+/* Footer 統一風格 */
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* 滑動條隱藏美化 */
+.popular-tours .tours-slider::-webkit-scrollbar {
+    display: none;
+}
+.popular-tours .tours-slider {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+/* ===== 導覽列（活潑淺粉風格）===== */
+.navbar {
+    background: linear-gradient(90deg, #ffd1dc, #ffe4ec);
+    padding: 10px 0;
+    box-shadow: 0 4px 10px rgba(255, 182, 193, 0.4);
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.navbar li {
+    position: relative;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #d63384;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+/* hover 活潑效果 */
+.navbar a:hover {
+    background-color: #ffb6c1;
+    color: white;
+    transform: scale(1.1) rotate(-2deg);
+    box-shadow: 0 4px 8px rgba(255, 105, 135, 0.4);
+}
+
+/* 點擊效果 */
+.navbar a:active {
+    transform: scale(0.95);
+}
+
+/* 底線動畫 */
+.navbar a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 5px;
+    width: 0;
+    height: 2px;
+    background: #ff69b4;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navbar a:hover::after {
+    width: 60%;
+}
+/* ===== Footer 活潑淺粉風格 ===== */
+footer {
+    background: linear-gradient(90deg, #ffd1dc, #ffe4ec);
+    text-align: center;
+    padding: 25px 0;
+    color: #d63384;
+    font-weight: bold;
+    box-shadow: 0 -4px 10px rgba(255, 182, 193, 0.4);
+}
+
+/* 版權文字 */
+footer p {
+    margin: 0 0 15px;
+    font-size: 0.95rem;
+}
+
+/* 社群圖示區 */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* icon 風格 */
+.social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.7);
+    color: #d63384;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+/* hover 活潑效果 */
+.social-icons a:hover {
+    background-color: #ffb6c1;
+    color: white;
+    transform: scale(1.2) rotate(8deg);
+    box-shadow: 0 4px 10px rgba(255, 105, 135, 0.5);
+}
+
+/* 點擊效果 */
+.social-icons a:active {
+    transform: scale(0.9);
+}
